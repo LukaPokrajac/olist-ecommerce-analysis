@@ -1,0 +1,5 @@
+# Data (download from Kaggle, see README)
+input/
+*.csv
+.ipynb_checkpoints/
+__pycache__/
